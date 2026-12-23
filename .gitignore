@@ -1,0 +1,16 @@
+# original course files (not part of this project)
+Indian_Laws_RAG_Solution.ipynb
+Indian_Laws_RAG_Solution.zip
+presentation/
+
+# unrelated notebook
+RAG_Personal_Resource_Assistant_Langchain,_Cohere_and_ChromaDB.ipynb
+
+# runtime state / caches
+.deepeval/
+mx_laws_rag_memory.db
+.ipynb_checkpoints/
+__pycache__/
+
+# built by Mexican_Laws_Ingest.ipynb (~77 MB), not committed
+mx_public_works_laws.db
